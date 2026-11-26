@@ -1,0 +1,18 @@
+[project]
+name = "real-time-stock-market-dashboard"
+version = "0.1.0"
+description = "Real-time stock market dashboard built with Python, Pandas, Plotly, Requests, and Streamlit"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "plotly>=7.2.0",
+    "requests>=2.34.2",
+    "streamlit>=1.67.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
